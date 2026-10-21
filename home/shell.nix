@@ -7,11 +7,6 @@
       export PATH="$PATH:$HOME/bin:$HOME/.local/bin:$HOME/go/bin:$HOME/.npm/bin:$HOME/.cargo/bin"
     '';
 
-    envExtra = ''
-      # eMudhra mitigation
-      export NODE_OPTIONS="''${NODE_OPTIONS:+$NODE_OPTIONS }--use-openssl-ca"
-    '';
-
     initContent = ''
       export BALENARC_NO_ANALYTICS=1
       export BUILDKIT_PROGRESS=plain
