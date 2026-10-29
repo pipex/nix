@@ -62,7 +62,6 @@
 
     # `brew install`
     brews = [
-      "httpie" # http client
       "diffutils" # diff tool
       "mas" # Mac App Store CLI
       "podman"
