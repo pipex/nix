@@ -46,14 +46,15 @@
     # You need to install all these Apps manually first so that your apple account have records for them.
     # otherwise Apple Store will refuse to install them.
     # For details, see https://github.com/mas-cli/mas
-    masApps = {
-      # TODO Feel free to add your favorite apps here.
-      # Xcode = 497799835;
-      Bitwarden = 1352778147;
-      Magnet = 441258766;
-      JoltOfCaffeine = 1437130425;
-      # DuckDuckGoSafari = 1482920575;
-    };
+    # Disabled: mas 7.0.0 needs jq, which brew's sanitized PATH can't find on macOS 14.
+    # masApps = {
+    #   # TODO Feel free to add your favorite apps here.
+    #   # Xcode = 497799835;
+    #   Bitwarden = 1352778147;
+    #   Magnet = 441258766;
+    #   JoltOfCaffeine = 1437130425;
+    #   # DuckDuckGoSafari = 1482920575;
+    # };
 
     taps = [
       "homebrew/services"
@@ -79,7 +80,7 @@
       "raycast"
       "tailscale-app"
       "zoom"
-      "appcleaner"
+      # "appcleaner"
       "ghostty"
       "wireshark-app"
       {
