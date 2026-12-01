@@ -46,8 +46,8 @@
     ]))
 
     (callPackage ../pkgs/balena-cli.nix {
-      version = "24.0.3";
-      hash = "1w6rma90w8yl9l88dgb2barkasjvrl8m69lgsanbl4wym6hqmr96";
+      version = "25.3.1";
+      hash = "134gdiay9x8mwiziqqqrfsiqpxc26q64q7pvqg3500c8xc656fi0";
     })
 
     (callPackage ../pkgs/safe-chain.nix {})
