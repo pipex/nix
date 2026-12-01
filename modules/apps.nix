@@ -21,6 +21,7 @@
     neovim
     git
     just # use Justfile to simplify nix-darwin's commands
+    podman
   ];
   environment.variables.EDITOR = "nvim";
 
@@ -39,7 +40,7 @@
       # Pass Homebrew 7's spelling directly, which is what nix-darwin master
       # generates. See https://github.com/nix-darwin/nix-darwin/issues/1787
       cleanup = "none";
-      extraFlags = ["--zap" "--force-cleanup"];
+      extraFlags = ["--zap" "--force-cleanup" "--verbose"];
     };
 
     # Applications to install from Mac App Store using mas.
@@ -58,14 +59,12 @@
 
     taps = [
       "homebrew/services"
-      "slp/krunkit"
     ];
 
     # `brew install`
     brews = [
       "diffutils" # diff tool
       "mas" # Mac App Store CLI
-      "podman"
       "pinentry-mac"
       "ykman"
       "trufflehog"
@@ -82,7 +81,7 @@
       "zoom"
       # "appcleaner"
       "ghostty"
-      "wireshark-app"
+      # "wireshark-app"
       {
         name = "librewolf"; 
         args = { no_quarantine = true; };
